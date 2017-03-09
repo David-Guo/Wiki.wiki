@@ -18,6 +18,8 @@
 * `ctrl+l`: 清屏
 * `ctrl+shift+c`: 复制（相当于鼠标左键拖拽）
 * `ctrl+shift+v`: 粘贴（相当于鼠标中键）
+* `ctrl+\`：undo
+* `ctrl+x+u`：redo
 
 ##其它
 * `ctrl+n`: 下一条命令
