@@ -15,3 +15,4 @@
 **Awk**
  * [[示例]]
 
+[shell 脚本逐行处理文本](http://www.cnblogs.com/dwdxdy/archive/2012/07/25/2608816.html)
